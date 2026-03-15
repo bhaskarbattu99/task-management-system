@@ -134,7 +134,7 @@ http://localhost:8080
 
 # 👨‍💻 Author
 
-**Srushti Wadkar**
+**Bhaskar Battu**
 BCA Student | Backend Developer Intern
 
 GitHub Profile
