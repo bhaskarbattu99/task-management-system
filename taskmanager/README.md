@@ -135,7 +135,7 @@ http://localhost:8080
 # 👨‍💻 Author
 
 **Bhaskar Battu**
-BCA Student | Backend Developer Intern
+ Backend Developer Intern
 
 GitHub Profile
 LinkedIn
